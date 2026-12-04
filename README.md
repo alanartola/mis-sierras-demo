@@ -1,6 +1,6 @@
 # Mis Sierras · Demostración
 
-**MODO DEMOSTRACIÓN – DATOS FICTICIOS.** Versión 1.1.0.
+**MODO DEMOSTRACIÓN – DATOS FICTICIOS.** Versión 1.2.0.
 
 Este repositorio contiene sólo la aplicación compilada para mostrarla en GitHub Pages: https://alanartola.github.io/mis-sierras-demo/
 
